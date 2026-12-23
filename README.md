@@ -1,12 +1,27 @@
-# 🚗 Drivers, Vehicles & Licenses Department (DVLD)
+<div align="center">
 
-![C#](https://img.shields.io/badge/Language-C%23-blue)
-![.NET Framework](https://img.shields.io/badge/Framework-.NET%20Framework%204.7.2-purple)
-![WinForms](https://img.shields.io/badge/UI-Windows%20Forms-green)
-![SQL Server](https://img.shields.io/badge/Database-SQL%20Server-red)
-![Architecture](https://img.shields.io/badge/Architecture-3--Tier-orange)
-![ADO.NET](https://img.shields.io/badge/Data%20Access-ADO.NET-yellow)
-![Git](https://img.shields.io/badge/Version%20Control-Git-orange)
+  <h1>🚗 Drivers, Vehicles & Licenses Department (DVLD)</h1>
+
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="44" height="44" title="C#" />&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt=".NET Framework 4.7.2" width="44" height="44" title=".NET Framework 4.7.2" />&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" alt="Windows Forms" width="44" height="44" title="Windows Forms" />&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="44" height="44" title="SQL Server" />&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" width="44" height="44" title="Visual Studio" />&nbsp;&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="44" height="44" title="Git" />
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/C%23-0B192C?style=flat-square" alt="C#" />
+    <img src="https://img.shields.io/badge/.NET_Framework_4.7.2-0B192C?style=flat-square" alt=".NET Framework" />
+    <img src="https://img.shields.io/badge/Windows_Forms-0B192C?style=flat-square" alt="WinForms" />
+    <img src="https://img.shields.io/badge/SQL_Server-0B192C?style=flat-square" alt="SQL Server" />
+    <img src="https://img.shields.io/badge/ADO.NET-0B192C?style=flat-square" alt="ADO.NET" />
+    <img src="https://img.shields.io/badge/3--Tier_Architecture-0891B2?style=flat-square" alt="Architecture" />
+    <img src="https://img.shields.io/badge/Git-0B192C?style=flat-square" alt="Git" />
+  </p>
+
+</div>
 
 A professional **Drivers, Vehicles & Licenses Department (DVLD)** desktop management system built using **C# Windows Forms**, **.NET Framework 4.7.2**, **SQL Server**, and a **3-Tier Architecture**.
 
@@ -19,7 +34,7 @@ The system automates the complete driving license workflow including people mana
 ## 🔐 Login Screen
 
 <p align="center">
-<img src="Images/frmlogin.png" width="900">
+  <img src="Images/frmlogin.png" alt="Login Screen" width="900" />
 </p>
 
 ---
@@ -27,7 +42,7 @@ The system automates the complete driving license workflow including people mana
 ## 🏠 Main Screen
 
 <p align="center">
-<img src="Images/frmMain.png" width="900">
+  <img src="Images/frmMain.png" alt="Main Screen" width="900" />
 </p>
 
 ---
@@ -161,7 +176,7 @@ Features
 # 🔐 Login
 
 <p align="center">
-<img src="Images/frmlogin.png" width="850">
+  <img src="Images/frmlogin.png" alt="Login" width="850" />
 </p>
 
 ---
@@ -169,7 +184,7 @@ Features
 # 🏠 Main Window
 
 <p align="center">
-<img src="Images/frmMain.png" width="850">
+  <img src="Images/frmMain.png" alt="Main Window" width="850" />
 </p>
 
 ---
@@ -178,11 +193,11 @@ Features
 
 | People List | Add / Update Person |
 |--------------|--------------------|
-| ![](Images/Pepole/frmListPeople.png) | ![](Images/Pepole/frmAddUpdatePerson.png) |
+| <img src="Images/Pepole/frmListPeople.png" alt="People List" /> | <img src="Images/Pepole/frmAddUpdatePerson.png" alt="Add / Update Person" /> |
 
 | Person Details |
 |----------------|
-| ![](Images/Pepole/frmPersonDetalis.png) |
+| <img src="Images/Pepole/frmPersonDetalis.png" alt="Person Details" /> |
 
 ---
 
@@ -190,18 +205,18 @@ Features
 
 | Users List | User Details |
 |------------|--------------|
-| ![](Images/User/frmlistUser.png) | ![](Images/User/frmUserDetalis.png) |
+| <img src="Images/User/frmlistUser.png" alt="Users List" /> | <img src="Images/User/frmUserDetalis.png" alt="User Details" /> |
 
 | Add / Update User | Change Password |
 |-------------------|-----------------|
-| ![](Images/User/frmAddUpdateUser.png) | ![](Images/User/frmChingeUser.png) |
+| <img src="Images/User/frmAddUpdateUser.png" alt="Add / Update User" /> | <img src="Images/User/frmChingeUser.png" alt="Change Password" /> |
 
 ---
 
 # 🚘 Drivers
 
 <p align="center">
-<img src="Images/Driver/frmListDriver.png" width="850">
+  <img src="Images/Driver/frmListDriver.png" alt="Drivers List" width="850" />
 </p>
 
 ---
@@ -210,11 +225,11 @@ Features
 
 | Applications | Add Application |
 |---------------|----------------|
-| ![](Images/Applications/Driving Licenses Services/Local Driver/frmListLocalDrivingLicense.png) | ![](Images/Applications/Driving Licenses Services/Local Driver/frmAddUpdateLocalDrivingLicense.png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/Local%20Driver/frmListLocalDrivingLicense.png" alt="Local Driving License Applications" /> | <img src="Images/Applications/Driving%20Licenses%20Services/Local%20Driver/frmAddUpdateLocalDrivingLicense.png" alt="Add Local Driving License Application" /> |
 
 | License Details |
 |-----------------|
-| ![](Images/Applications/Driving Licenses Services/Local Driver/frmShowLocalDrivingLicense.png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/Local%20Driver/frmShowLocalDrivingLicense.png" alt="Local Driving License Details" /> |
 
 ---
 
@@ -222,22 +237,23 @@ Features
 
 | Applications | Add License |
 |---------------|-------------|
-| ![](Images/Applications/Driving Licenses Services/International License/frmListInternationalLicense .png) | ![](Images/Applications/Driving Licenses Services/International License/frmAddUpdateInternational License .png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/International%20License/frmListInternationalLicense%20.png" alt="International License Applications" /> | <img src="Images/Applications/Driving%20Licenses%20Services/International%20License/frmAddUpdateInternational%20License%20.png" alt="Add International License" /> |
 
 | License Details |
 |-----------------|
-| ![](Images/Applications/Driving Licenses Services/International License/frmShowInternationalLicense .png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/International%20License/frmShowInternationalLicense%20.png" alt="International License Details" /> |
 
 ---
+
 # 🚔 Detained Licenses
 
 | Detain License | Detained Licenses |
 |----------------|-------------------|
-| ![](Images/Applications/Detain Licenses/frmDetainLicenses.png) | ![](Images/Applications/Detain Licenses/frmListDetainLicenses.png) |
+| <img src="Images/Applications/Detain%20Licenses/frmDetainLicenses.png" alt="Detain License" /> | <img src="Images/Applications/Detain%20Licenses/frmListDetainLicenses.png" alt="Detained Licenses" /> |
 
 | Release Detained License |
 |--------------------------|
-| ![](Images/Applications/Detain Licenses/frmReleaseDetainedLicense.png) |
+| <img src="Images/Applications/Detain%20Licenses/frmReleaseDetainedLicense.png" alt="Release Detained License" /> |
 
 ---
 
@@ -245,11 +261,11 @@ Features
 
 | License History | Renew License |
 |-----------------|---------------|
-| ![](Images/Applications/Driving Licenses Services/frmLicenseHistory.png) | ![](Images/Applications/Driving Licenses Services/frmRenwApplicationLicense.png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/frmLicenseHistory.png" alt="License History" /> | <img src="Images/Applications/Driving%20Licenses%20Services/frmRenwApplicationLicense.png" alt="Renew License" /> |
 
 | Replace Damaged License | Release Detained License |
 |--------------------------|--------------------------|
-| ![](Images/Applications/Driving Licenses Services/frmReplacementForDamagedLicense.png) | ![](Images/Applications/Driving Licenses Services/frmReleaseDetainedLicense.png) |
+| <img src="Images/Applications/Driving%20Licenses%20Services/frmReplacementForDamagedLicense.png" alt="Replace Damaged License" /> | <img src="Images/Applications/Driving%20Licenses%20Services/frmReleaseDetainedLicense.png" alt="Release Detained License" /> |
 
 ---
 
@@ -257,11 +273,11 @@ Features
 
 | Application Types |
 |-------------------|
-| ![](Images/Applications/Manage Application Types/frmListManageApplicationTypes.png) |
+| <img src="Images/Applications/Manage%20Application%20Types/frmListManageApplicationTypes.png" alt="Application Types" /> |
 
 | Edit Application Type |
 |-----------------------|
-| ![](Images/Applications/Manage Application Types/frmEditManageApplicationTypes.png) |
+| <img src="Images/Applications/Manage%20Application%20Types/frmEditManageApplicationTypes.png" alt="Edit Application Type" /> |
 
 ---
 
@@ -269,11 +285,11 @@ Features
 
 | Test Types |
 |------------|
-| ![](Images/Applications/Manage Test Types/frmListManageTestTypes.png) |
+| <img src="Images/Applications/Manage%20Test%20Types/frmListManageTestTypes.png" alt="Test Types" /> |
 
 | Edit Test Type |
 |----------------|
-| ![](Images/Applications/Manage Test Types/frmEditManageTestTypes.png) |
+| <img src="Images/Applications/Manage%20Test%20Types/frmEditManageTestTypes.png" alt="Edit Test Type" /> |
 
 ---
 
@@ -508,6 +524,7 @@ DVLD
 │
 └── README.md
 ```
+
 ---
 
 # ⚙ Installation
@@ -529,7 +546,7 @@ Before running the application, make sure you have:
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/Albarafahed/DVLD-Windows-Form-CSharp.git
+git clone [https://github.com/Albarafahed/DVLD-Windows-Form-CSharp.git](https://github.com/Albarafahed/DVLD-Windows-Form-CSharp.git)
 ```
 
 2. Open the solution.
@@ -749,8 +766,14 @@ This project demonstrates practical experience with:
 
 .NET Developer
 
-- GitHub: https://github.com/Albarafahed
-- LinkedIn: https://www.linkedin.com/in/albara-csharp-developer/
+<p>
+  <a href="https://github.com/Albarafahed">
+    <img src="https://img.shields.io/badge/GitHub-Albarafahed-0B192C?style=flat-square&logo=github&logoColor=06B6D4" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/albara-csharp-developer/">
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Albara_Fahed-0891B2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
